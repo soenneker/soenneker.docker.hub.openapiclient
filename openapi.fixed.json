@@ -5153,8 +5153,8 @@
           "primary_email": {
             "type": "string",
             "description": "The user\u0027s email primary address.",
-            "example": "example@docker.com",
-            "deprecated": true
+            "deprecated": true,
+            "example": "example@docker.com"
           },
           "last_logged_in_at": {
             "type": [
